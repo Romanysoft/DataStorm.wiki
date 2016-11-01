@@ -1,5 +1,12 @@
 Note: Every release includes bug fixes. In most cases, these are not included in the changelog.
 
+
+---
+
+[DataStorm 4.24](http://romanysoft.github.io/DataStorm/versions.html#) - 2016-10-31
+
+* [Upgrade] Some core components upgrade
+
 ---
 
 [DataStorm 4.23](http://romanysoft.github.io/DataStorm/versions.html#) - 2016-04-08
