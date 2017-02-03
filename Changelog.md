@@ -3,6 +3,24 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 
 ---
 
+[DataStorm 4.36](http://romanysoft.github.io/DataStorm/versions.html#) - 2017-02-03
+
+**== Major change ==**
+* Some core data process plugin upgrade to the lastest version.
+* NativeEngine upgrade 
+
+**== Features ==**
+ * Fixed issue: JSONstream support zipped/gziped JSON instead of raw JSON
+ * Fixed issue: Not able to parse large JSON object with JSON.parse() 
+ * Fixed issue: Accessing begining of json file and continue to parse the revelant data 
+
+
+**== Bug Fixes ==**
+ * Fixed issue: Auto-detect YAML headers in non full-YAML files
+ * Fixed issue: Empty arrays cause errors
+
+---
+
 [DataStorm 4.24](http://romanysoft.github.io/DataStorm/versions.html#) - 2016-10-31
 
 * [Upgrade] Some core components upgrade
